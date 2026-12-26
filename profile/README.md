@@ -7,7 +7,6 @@ Yol Companion is a local AI companion that lives on your own machine — no clou
 *Yol* is Turkish for *road*. It is the one who sits beside you on the way.
 
 - Landing page: https://yol-companion.github.io
-- Русская версия: [profile/README_RU.md](profile/README_RU.md)
 
 ## Mission
 
